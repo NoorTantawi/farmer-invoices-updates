@@ -1,8 +1,8 @@
 {
   "client": "ali-attal",
-  "version": "1.8.9",
-  "notes": "التقويم: كل يوم عليه مستند يظهر فيه اسمه («الاتفاقية» أو «التقرير المرضي») على كل أيام فترته، والضغط عليه يفتح المستند نفسه. نماذج طلب الإجازة الفارغة انتقلت من «المستندات» إلى «التقارير» (وتبقى في «النماذج»).",
-  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.8.9/FarmerInvoices-AliAttal.exe",
-  "sha256": "b29dc75d484722638e97a370f9c0296c0aabf42167fe6324791e74b592cce41c",
-  "signature": "vWIHepc5m5nczidHKu6Phj8rZkMLsf/M5AG5LlYfNUOiWOuKOTLahNNKX1G24nX6ol4veTEr1nJBkmUKqu0hDQ=="
+  "version": "1.9.0",
+  "notes": "نظام رواتب كامل: الضمان الاجتماعي (7.5% على الموظف و14.25% على الشركة)، والبدلات والمكافآت والعمل الإضافي والخصومات والسلف. كشف واحد لكل الموظفين للتدقيق والتسليم، وقسيمة مفصلة لكل موظف بتوقيع المدير، وكشف بالمطلوب توريده للضمان ومجموع الرواتب. بعد اعتماد الشهر لا تتغيّر أرقامه. البرنامج يفتح على أيقونات، وكذلك قسم الدوام والإجازات. خيار «استقالة» للموظف: لا يظهر بعدها في القوائم والتقارير، وسجلاته محفوظة.",
+  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.9.0/FarmerInvoices-AliAttal.exe",
+  "sha256": "61ff1e8b218b4f8ac3d05a4b39e5361e64ef18b971057990022d73428e7e7707",
+  "signature": "iX/OpWBrVAeqzu3liNIxdQ/tBwB8+8XyUu0C0An+yyyaqvw5mA57FSxFxJ1nScLdQcTbPbMD10ynttnpDQJwAA=="
 }
