@@ -1,8 +1,8 @@
 {
   "client": "ali-attal",
-  "version": "1.9.0",
-  "notes": "نظام رواتب كامل: الضمان الاجتماعي (7.5% على الموظف و14.25% على الشركة)، والبدلات والمكافآت والعمل الإضافي والخصومات والسلف. كشف واحد لكل الموظفين للتدقيق والتسليم، وقسيمة مفصلة لكل موظف بتوقيع المدير، وكشف بالمطلوب توريده للضمان ومجموع الرواتب. بعد اعتماد الشهر لا تتغيّر أرقامه. البرنامج يفتح على أيقونات، وكذلك قسم الدوام والإجازات. خيار «استقالة» للموظف: لا يظهر بعدها في القوائم والتقارير، وسجلاته محفوظة.",
-  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.9.0/FarmerInvoices-AliAttal.exe",
-  "sha256": "61ff1e8b218b4f8ac3d05a4b39e5361e64ef18b971057990022d73428e7e7707",
-  "signature": "iX/OpWBrVAeqzu3liNIxdQ/tBwB8+8XyUu0C0An+yyyaqvw5mA57FSxFxJ1nScLdQcTbPbMD10ynttnpDQJwAA=="
+  "version": "1.9.1",
+  "notes": "قسيمة الراتب: الشهر مكتوب برقمه «عن شهر 11 / 2026» مع اسمه وأول يوم وآخر يوم فيه، وأيام الحضور والغياب والإجازات فوق صافي الراتب، ولم تعد تظهر فيها حصة الشركة في الضمان ولا رصيد الإجازات. ملاحظة السلفة (مثل خضار من المحل أو نقداً) تظهر في القسيمة وفي كشف الرواتب. كشف الرواتب فيه عمود لأيام الدوام، وتحت مبلغ الغياب والتأخير عدد الأيام والساعات. الغياب المتروك على «تلقائي» يُحسب بأجر كما كان، ويظهر الآن في الكشف «بأجر»، وينبّه البرنامج إليه قبل اعتماد الشهر.",
+  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.9.1/FarmerInvoices-AliAttal.exe",
+  "sha256": "4c9749f48886463dc1f96685fa4ab384ff1b673bdc0cde3bc3c82a5b4d45cc1b",
+  "signature": "jeurTN31J6NO/R/ZNMid+dcwMkWzBUNegUzj9WFery5NL2G0Ia+Sl0qbE26pSUueMfCg+Vng4TbE2SH8FOwKBw=="
 }
