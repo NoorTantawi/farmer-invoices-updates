@@ -1,8 +1,8 @@
 {
   "client": "ali-attal",
-  "version": "1.9.1",
-  "notes": "قسيمة الراتب: الشهر مكتوب برقمه «عن شهر 11 / 2026» مع اسمه وأول يوم وآخر يوم فيه، وأيام الحضور والغياب والإجازات فوق صافي الراتب، ولم تعد تظهر فيها حصة الشركة في الضمان ولا رصيد الإجازات. ملاحظة السلفة (مثل خضار من المحل أو نقداً) تظهر في القسيمة وفي كشف الرواتب. كشف الرواتب فيه عمود لأيام الدوام، وتحت مبلغ الغياب والتأخير عدد الأيام والساعات. الغياب المتروك على «تلقائي» يُحسب بأجر كما كان، ويظهر الآن في الكشف «بأجر»، وينبّه البرنامج إليه قبل اعتماد الشهر.",
-  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.9.1/FarmerInvoices-AliAttal.exe",
-  "sha256": "4c9749f48886463dc1f96685fa4ab384ff1b673bdc0cde3bc3c82a5b4d45cc1b",
-  "signature": "jeurTN31J6NO/R/ZNMid+dcwMkWzBUNegUzj9WFery5NL2G0Ia+Sl0qbE26pSUueMfCg+Vng4TbE2SH8FOwKBw=="
+  "version": "1.9.2",
+  "notes": "قسيمة الراتب بشكل جديد: بيانات الموظف بعمودين وفترة الراتب، ثم أيام الحضور، ثم جدول واحد فيه الاستحقاقات بجانب الاقتطاعات مع الأيام، والمجموع والصافي والمبلغ كتابةً. لا تظهر نسبة الضمان ولا الرقم الوطني ولا رقم الضمان في القسيمة. رقم الضمان والرقم الوطني والإعفاء الضريبي تُدخل الآن من نموذج الموظف في صفحة الموظفون. تنبيه «دوام ناقص» يظهر في صفحات الدوام فقط، لا في الشاشة الرئيسية ولا في الفواتير.",
+  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.9.2/FarmerInvoices-AliAttal.exe",
+  "sha256": "feaaf0707ffc868d8a84a4b946088a545cb4f16c8bce9ab8b9e6c101473493a4",
+  "signature": "ocgyBqzvylwFTZ1frZj/YY/rkJdpnKw0N4Ca3lD2itmBHnn2ZHMih3TuLazRpj/SptpNi7B3Vt+64yrWRBWMAQ=="
 }
