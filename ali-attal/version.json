@@ -1,8 +1,8 @@
 {
   "client": "ali-attal",
-  "version": "1.9.2",
-  "notes": "قسيمة الراتب بشكل جديد: بيانات الموظف بعمودين وفترة الراتب، ثم أيام الحضور، ثم جدول واحد فيه الاستحقاقات بجانب الاقتطاعات مع الأيام، والمجموع والصافي والمبلغ كتابةً. لا تظهر نسبة الضمان ولا الرقم الوطني ولا رقم الضمان في القسيمة. رقم الضمان والرقم الوطني والإعفاء الضريبي تُدخل الآن من نموذج الموظف في صفحة الموظفون. تنبيه «دوام ناقص» يظهر في صفحات الدوام فقط، لا في الشاشة الرئيسية ولا في الفواتير.",
-  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.9.2/FarmerInvoices-AliAttal.exe",
-  "sha256": "feaaf0707ffc868d8a84a4b946088a545cb4f16c8bce9ab8b9e6c101473493a4",
-  "signature": "ocgyBqzvylwFTZ1frZj/YY/rkJdpnKw0N4Ca3lD2itmBHnn2ZHMih3TuLazRpj/SptpNi7B3Vt+64yrWRBWMAQ=="
+  "version": "1.9.3",
+  "notes": "فواتير التقرير الجديد لا تُستبعد من صفحة فُتحت قبله، والتاريخ في الملاحظات لا يقطع الفاتورة",
+  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.9.3/FarmerInvoices-AliAttal.exe",
+  "sha256": "599fe44838e57700f86c8612ffc9969ff3a962122300b33d2dfe7b310c061296",
+  "signature": "c5SbB1cixoBQ6vodI34myiJjhLK9fjBLOx1lccQf34gfv7/yFAtTdg45lneqiJDD2T6xCB2fVqM/4TUf7zzODg=="
 }
