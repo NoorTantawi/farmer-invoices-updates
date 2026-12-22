@@ -1,8 +1,8 @@
 {
   "client": "ali-attal",
-  "version": "1.10.0",
-  "notes": "حسابات المزرعة: السيارات والمبيعات والدفعات والتمويل والصافي، مع الإدخال من Excel، وفتح الصفحة تلقائيًا بعد التحديث",
-  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.10.0/FarmerInvoices-AliAttal.exe",
-  "sha256": "71bf6380ee8c277b9693d71d9e2726a830ec1f651940f22b8b1e3b924f69f025",
-  "signature": "gXHLM7kfER0BVAd7vLcgVViSRmP6RlVUq/YZmUmyORoIs80wT91hXLd2GdtEJ+JZzDmWNunk+F9WjYLMP3z8Cw=="
+  "version": "1.10.1",
+  "notes": "تقارير المزرعة: كشف المبيعات لكل جهة بيع وكشف حساب لكل وسيط، واسم المزرعة على صفحاتها ومطبوعاتها",
+  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.10.1/FarmerInvoices-AliAttal.exe",
+  "sha256": "f38901d671183d903d2f1ce3430676a9fe83f53293605207b593195c7be26ff6",
+  "signature": "bFMqschy/DDQQxX23PraKmVLIre8KjHy6ZIeZXSHs2omssbuOoUnXOvzP6rLBq/75A5EUWUOS01r6NHDE83PCg=="
 }
