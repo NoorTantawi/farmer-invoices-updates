@@ -1,8 +1,8 @@
 {
   "client": "ali-attal",
-  "version": "1.9.3",
-  "notes": "فواتير التقرير الجديد لا تُستبعد من صفحة فُتحت قبله، والتاريخ في الملاحظات لا يقطع الفاتورة",
-  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.9.3/FarmerInvoices-AliAttal.exe",
-  "sha256": "599fe44838e57700f86c8612ffc9969ff3a962122300b33d2dfe7b310c061296",
-  "signature": "c5SbB1cixoBQ6vodI34myiJjhLK9fjBLOx1lccQf34gfv7/yFAtTdg45lneqiJDD2T6xCB2fVqM/4TUf7zzODg=="
+  "version": "1.10.0",
+  "notes": "حسابات المزرعة: السيارات والمبيعات والدفعات والتمويل والصافي، مع الإدخال من Excel، وفتح الصفحة تلقائيًا بعد التحديث",
+  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.10.0/FarmerInvoices-AliAttal.exe",
+  "sha256": "71bf6380ee8c277b9693d71d9e2726a830ec1f651940f22b8b1e3b924f69f025",
+  "signature": "gXHLM7kfER0BVAd7vLcgVViSRmP6RlVUq/YZmUmyORoIs80wT91hXLd2GdtEJ+JZzDmWNunk+F9WjYLMP3z8Cw=="
 }
