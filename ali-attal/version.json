@@ -1,8 +1,8 @@
 {
   "client": "ali-attal",
-  "version": "1.10.1",
-  "notes": "تقارير المزرعة: كشف المبيعات لكل جهة بيع وكشف حساب لكل وسيط، واسم المزرعة على صفحاتها ومطبوعاتها",
-  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.10.1/FarmerInvoices-AliAttal.exe",
-  "sha256": "f38901d671183d903d2f1ce3430676a9fe83f53293605207b593195c7be26ff6",
-  "signature": "bFMqschy/DDQQxX23PraKmVLIre8KjHy6ZIeZXSHs2omssbuOoUnXOvzP6rLBq/75A5EUWUOS01r6NHDE83PCg=="
+  "version": "1.11.0",
+  "notes": "المزرعة تُفتح أولاً ولها قوائمها وحدها، ومزارع تشتري وتبيع بالوزن، وتعديل السجلات من Excel، والفاتورة وصورها في نافذة، وكشف حساب المزرعة. وفي البرنامج كله: الأحدث أولاً، والرجوع إلى القائمة كما كانت، والصفحة المفتوحة تتحدّث وحدها، والمبالغ تُكتب دون فواصل",
+  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.11.0/FarmerInvoices-AliAttal.exe",
+  "sha256": "a00cf88f888265b43fce120948fddb516e438f831cb76fe09408f122e8bb1a6a",
+  "signature": "txX9DVAuaHmeBwX1+dJj16fz37HGNqg+fPOE3FCfVlPuJjppZmWpRLwUF63Qj+Zycy+IVskRJ964Xpd+07hMBQ=="
 }
