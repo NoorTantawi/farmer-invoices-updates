@@ -1,8 +1,8 @@
 {
   "client": "ali-attal",
-  "version": "1.11.0",
-  "notes": "المزرعة تُفتح أولاً ولها قوائمها وحدها، ومزارع تشتري وتبيع بالوزن، وتعديل السجلات من Excel، والفاتورة وصورها في نافذة، وكشف حساب المزرعة. وفي البرنامج كله: الأحدث أولاً، والرجوع إلى القائمة كما كانت، والصفحة المفتوحة تتحدّث وحدها، والمبالغ تُكتب دون فواصل",
-  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.11.0/FarmerInvoices-AliAttal.exe",
-  "sha256": "a00cf88f888265b43fce120948fddb516e438f831cb76fe09408f122e8bb1a6a",
-  "signature": "txX9DVAuaHmeBwX1+dJj16fz37HGNqg+fPOE3FCfVlPuJjppZmWpRLwUF63Qj+Zycy+IVskRJ964Xpd+07hMBQ=="
+  "version": "1.12.0",
+  "notes": "نسخة تجريبية لحسابات المزرعة، جرّبها وأخبرنا بما ينقص. أكثر من صنف على الإرسالية الواحدة، والبيع بالعدد أو بالوزن في الفاتورة نفسها، ووزن الفارغ ثابت أو متغيّر، وتقارير لوسيط واحد وفيها عدد السيارات والأوزان والصافي، وتفريغ حسابات المزرعة من إعداداتها مع إمكانية استرجاعها",
+  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.12.0/FarmerInvoices-AliAttal.exe",
+  "sha256": "431f71dda22eaf72012d649a7bc6cd5941145dac71afe4c162407a5afeb83426",
+  "signature": "agZFieMBXYLvUOXASbdSkr3wjld9bNDMAYGj/aHreoLLSHS2K/vWIf4ULGZb6YN+xHAWWDWxfgELvkLe/GRLDQ=="
 }
