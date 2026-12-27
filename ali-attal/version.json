@@ -1,8 +1,8 @@
 {
   "client": "ali-attal",
-  "version": "1.12.0",
-  "notes": "نسخة تجريبية لحسابات المزرعة، جرّبها وأخبرنا بما ينقص. أكثر من صنف على الإرسالية الواحدة، والبيع بالعدد أو بالوزن في الفاتورة نفسها، ووزن الفارغ ثابت أو متغيّر، وتقارير لوسيط واحد وفيها عدد السيارات والأوزان والصافي، وتفريغ حسابات المزرعة من إعداداتها مع إمكانية استرجاعها",
-  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.12.0/FarmerInvoices-AliAttal.exe",
-  "sha256": "431f71dda22eaf72012d649a7bc6cd5941145dac71afe4c162407a5afeb83426",
-  "signature": "agZFieMBXYLvUOXASbdSkr3wjld9bNDMAYGj/aHreoLLSHS2K/vWIf4ULGZb6YN+xHAWWDWxfgELvkLe/GRLDQ=="
+  "version": "1.13.0",
+  "notes": "نسخة تجريبية لحسابات المزرعة، جرّبها وأخبرنا بما ينقص. ملخص لكل وسيط فيه السيارات والصناديق والأوزان ومتوسط سعر البيع قبل الخصم وبعده وكل ما خصمه من الفاتورة، وصفحة للفواتير التي لم تُحصَّل تُدخل منها مباشرة، والدفعة مرتبطة بفاتورتها ومعها صورة الشيك وطباعة السند، وقصّ الصور، ونسخة من المزرعة للتجربة لا تمسّ حساباتك، وكل الأصناف تظهر في الطباعة، وتعديل الإرسالية بعد حفظها، والمصاريف صارت ما تسجّله أنت على المزرعة وحده",
+  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.13.0/FarmerInvoices-AliAttal.exe",
+  "sha256": "86c289edb3c79847994c80491b2373d8393622d2f4b0ba242e23db0edb9095ad",
+  "signature": "yDuWpTRW1/a3apQH/qQ/0PsodGMWFcHrpZaglqPZMyZKXxq2fsRGZ03F0b6MApGj8TR2mKDFhDSy2SACWv1LCA=="
 }
