@@ -1,8 +1,8 @@
 {
   "client": "ali-attal",
-  "version": "1.13.0",
-  "notes": "نسخة تجريبية لحسابات المزرعة، جرّبها وأخبرنا بما ينقص. ملخص لكل وسيط فيه السيارات والصناديق والأوزان ومتوسط سعر البيع قبل الخصم وبعده وكل ما خصمه من الفاتورة، وصفحة للفواتير التي لم تُحصَّل تُدخل منها مباشرة، والدفعة مرتبطة بفاتورتها ومعها صورة الشيك وطباعة السند، وقصّ الصور، ونسخة من المزرعة للتجربة لا تمسّ حساباتك، وكل الأصناف تظهر في الطباعة، وتعديل الإرسالية بعد حفظها، والمصاريف صارت ما تسجّله أنت على المزرعة وحده",
-  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.13.0/FarmerInvoices-AliAttal.exe",
-  "sha256": "86c289edb3c79847994c80491b2373d8393622d2f4b0ba242e23db0edb9095ad",
-  "signature": "yDuWpTRW1/a3apQH/qQ/0PsodGMWFcHrpZaglqPZMyZKXxq2fsRGZ03F0b6MApGj8TR2mKDFhDSy2SACWv1LCA=="
+  "version": "1.14.0",
+  "notes": "مزرعة للتجربة: ضع علامتها حين تضيف مزرعة جديدة، وجرّب فيها ما تريد. لا تدخل في مجموع المزارع ولا تؤثر في غيرها، وتحذفها أنت حين تنتهي منها. والمزرعة الحقيقية تُنقل إلى الأرشيف وتعود منه ولا تُحذف. ونسخ التجربة التي عملتها من قبل صارت مزارع للتجربة. ورُفعت علامة «نسخة تجريبية» عن البرنامج",
+  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.14.0/FarmerInvoices-AliAttal.exe",
+  "sha256": "edaa89c487198e4f55d45ae4f3e63147509838f0327028a63f66254a2b4ff80c",
+  "signature": "vNJ6uOfSdLmsyCcvzhXjnICqkKox1E3t0tr3mqUmaKVgmemZVsE5rA7rmzQhAx6GBJ+7NhfP9lRk3YEsNn2yDg=="
 }
