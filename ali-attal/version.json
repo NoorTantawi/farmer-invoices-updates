@@ -1,8 +1,8 @@
 {
   "client": "ali-attal",
-  "version": "1.14.0",
-  "notes": "مزرعة للتجربة: ضع علامتها حين تضيف مزرعة جديدة، وجرّب فيها ما تريد. لا تدخل في مجموع المزارع ولا تؤثر في غيرها، وتحذفها أنت حين تنتهي منها. والمزرعة الحقيقية تُنقل إلى الأرشيف وتعود منه ولا تُحذف. ونسخ التجربة التي عملتها من قبل صارت مزارع للتجربة. ورُفعت علامة «نسخة تجريبية» عن البرنامج",
-  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.14.0/FarmerInvoices-AliAttal.exe",
-  "sha256": "edaa89c487198e4f55d45ae4f3e63147509838f0327028a63f66254a2b4ff80c",
-  "signature": "vNJ6uOfSdLmsyCcvzhXjnICqkKox1E3t0tr3mqUmaKVgmemZVsE5rA7rmzQhAx6GBJ+7NhfP9lRk3YEsNn2yDg=="
+  "version": "1.15.0",
+  "notes": "القائمة في مربعات على اليمين في كل قسم، وصفحة «الخارج من التوضيب» بمجموع الصناديق والأوزان المرسلة إلى كل الوسطاء، وطباعة الفواتير التي لم تصل بعد والتي لم تُقبض، وإضافة مزرعة من أعلى الصفحة وتعديل اسمها أو نقلها إلى الأرشيف من هناك",
+  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.15.0/FarmerInvoices-AliAttal.exe",
+  "sha256": "52018e35011599b29ae72fce010a047e72585660d4f56f71da9a2fc89b80176d",
+  "signature": "Gpn4ghBohVLozysurPzmGAcYvInkIDJKzYkRUSs5FBJjCQvBX33Axf1fBviQgKffrybvuDbV6vgUDGZiq2FRCw=="
 }
