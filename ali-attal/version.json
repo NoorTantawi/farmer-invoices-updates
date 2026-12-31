@@ -1,8 +1,8 @@
 {
   "client": "ali-attal",
-  "version": "1.15.0",
-  "notes": "القائمة في مربعات على اليمين في كل قسم، وصفحة «الخارج من التوضيب» بمجموع الصناديق والأوزان المرسلة إلى كل الوسطاء، وطباعة الفواتير التي لم تصل بعد والتي لم تُقبض، وإضافة مزرعة من أعلى الصفحة وتعديل اسمها أو نقلها إلى الأرشيف من هناك",
-  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.15.0/FarmerInvoices-AliAttal.exe",
-  "sha256": "52018e35011599b29ae72fce010a047e72585660d4f56f71da9a2fc89b80176d",
-  "signature": "Gpn4ghBohVLozysurPzmGAcYvInkIDJKzYkRUSs5FBJjCQvBX33Axf1fBviQgKffrybvuDbV6vgUDGZiq2FRCw=="
+  "version": "1.16.0",
+  "notes": "اختيار صندوق أو شوال في كل إرسالية واستلام، ولكل منهما عدده ومتوسطه ووزنه الفارغ، وترتيب أوضح لملخص الوسطاء من السعر قبل إلى الصافي، واختيار الوسيط من القائمة يُطبَّق فوراً، وإصلاح عناوين الجداول التي كانت تغطي السطر الأول",
+  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.16.0/FarmerInvoices-AliAttal.exe",
+  "sha256": "f772e9e2da1583f32f2a1763264a8105896ce21fe932002feb9235bf07433334",
+  "signature": "2m9BC/hazMrfi7A93ETK+DzB9cUX8EL69BiOQpTUnzg8iuiV0p/laR2kn9NrRSCGsSQ83kQGnsBmG2bneJstBw=="
 }
