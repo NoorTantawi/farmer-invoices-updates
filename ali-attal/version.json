@@ -1,8 +1,8 @@
 {
   "client": "ali-attal",
-  "version": "1.16.0",
-  "notes": "اختيار صندوق أو شوال في كل إرسالية واستلام، ولكل منهما عدده ومتوسطه ووزنه الفارغ، وترتيب أوضح لملخص الوسطاء من السعر قبل إلى الصافي، واختيار الوسيط من القائمة يُطبَّق فوراً، وإصلاح عناوين الجداول التي كانت تغطي السطر الأول",
-  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.16.0/FarmerInvoices-AliAttal.exe",
-  "sha256": "f772e9e2da1583f32f2a1763264a8105896ce21fe932002feb9235bf07433334",
-  "signature": "2m9BC/hazMrfi7A93ETK+DzB9cUX8EL69BiOQpTUnzg8iuiV0p/laR2kn9NrRSCGsSQ83kQGnsBmG2bneJstBw=="
+  "version": "1.17.0",
+  "notes": "لكل قسم ترخيص مستقل بتاريخه، ويُضاف مفتاح القسم إلى ما عندك ولا يلغيه. صفحة التفعيل تعرض ما يشمله ترخيص الجهاز ومتى ينتهي كل قسم، والتنبيه يذكر القسم الذي ينتهي أولاً. وصفحتا المستخدمين والنسخ الاحتياطي متاحتان ولو لم يشمل الترخيص الدوام",
+  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.17.0/FarmerInvoices-AliAttal.exe",
+  "sha256": "611403cf103e136d05284f8c6aa5ebc24f920ac375b1f7dab86e795b4d4fb771",
+  "signature": "p5a0q/ti2Vs+NPE5UaK2+4HdwAWn4pMEF1cG3A635He9ucPw6AdsVxM+vh7Cbg8+tyE9m3YnVqBkPqTi5oavBw=="
 }
