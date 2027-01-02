@@ -1,8 +1,8 @@
 {
   "client": "ali-attal",
-  "version": "1.17.0",
-  "notes": "لكل قسم ترخيص مستقل بتاريخه، ويُضاف مفتاح القسم إلى ما عندك ولا يلغيه. صفحة التفعيل تعرض ما يشمله ترخيص الجهاز ومتى ينتهي كل قسم، والتنبيه يذكر القسم الذي ينتهي أولاً. وصفحتا المستخدمين والنسخ الاحتياطي متاحتان ولو لم يشمل الترخيص الدوام",
-  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.17.0/FarmerInvoices-AliAttal.exe",
-  "sha256": "611403cf103e136d05284f8c6aa5ebc24f920ac375b1f7dab86e795b4d4fb771",
-  "signature": "p5a0q/ti2Vs+NPE5UaK2+4HdwAWn4pMEF1cG3A635He9ucPw6AdsVxM+vh7Cbg8+tyE9m3YnVqBkPqTi5oavBw=="
+  "version": "1.18.0",
+  "notes": "شروط استعمال يقرأها كل حساب ويوافق عليها مرة واحدة عند أول دخول، ومعها نسخة للطباعة والتوقيع. وعلامة ملكية خافتة على الشاشات لا تظهر على المطبوعات، وحماية أقوى للترخيص. وإصلاح رصيد الإجازة السنوية الذي كان يسقط ما بقي منه من السنة الماضية مع بداية السنة الجديدة",
+  "url": "https://github.com/NoorTantawi/farmer-invoices-updates/releases/download/ali-attal-v1.18.0/FarmerInvoices-AliAttal.exe",
+  "sha256": "72be7095cf6afb20741398bdebd1a61318cadff001c0175739dabb38e6ccbed2",
+  "signature": "3W7bCaBjXbQMojxitD9HSs+jEBadzOGQMIRBZnImCna1JTqYJH0Xo08975gkG8qCtTsvtT7gEtYS9ZDN7CfiBQ=="
 }
